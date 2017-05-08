@@ -24,11 +24,10 @@ In the above case, type:
 `cd Desktop`
 `cd moosic`
 
-9) Once you have navigated to your folder, type the following commands :
-
-`git add .
-git commit -am "Moosic Bot"
-git push heroku master`
+9) Once you have navigated to your folder, type the following commands :  
+`git add .`  
+`git commit -am "Moosic Bot"`  
+`git push heroku master`  
 
 10) Once you have done that, type the following command :
 `heroku run chmod +x run_linux.sh`

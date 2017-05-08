@@ -19,10 +19,9 @@ heroku login
 
 8) Then navigate to where your moosic bot is - for ease of access we will assume your moosic bot is in a moosic folder on desktop.
 
-In the above case, type:
-
-`cd Desktop`
-`cd moosic`
+In the above case, type:  
+`cd Desktop`  
+`cd moosic`  
 
 9) Once you have navigated to your folder, type the following commands :  
 `git add .`  

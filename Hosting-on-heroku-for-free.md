@@ -12,13 +12,12 @@
 
 5) In this guide, we will be using Heroku CLI so make sure you install it.
 
-6) After installing it, open CMD and type the following command:  
+6) After installing it, open CMD inside the folder you have Moosic setup in, and type the following command:  
 `heroku login`
 
 7)  Then login with your heroku account credentials.
 
-8) Then navigate to where your moosic bot is, right click inside the folder and click **"git bash"**
-Then type the following commands:    
+8) Type the following commands:   
 `git init`  
 `heroku git:remote -a <app name>` 
 

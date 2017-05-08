@@ -8,7 +8,7 @@
 
 3) Assign the app a name, and choose the location to host it (*we recommend USA*)
 
-4) After creating the app, click the app and go to **"Deploy"** Tab
+4) After creating the app, click the app and go to **Deploy** Tab
 
 5) In this guide, we will be using Heroku CLI so make sure you install it.
 

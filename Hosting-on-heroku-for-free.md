@@ -22,8 +22,10 @@ Then type the following commands:
 `git init`  
 `heroku git:remote -a <app name>` 
 
-9) Once you have navigated to your folder, type the following commands :  
+9) Once you have navigated to your folder, type the following commands:  
 `git add .`  
+`heroku plugins:install heroku-cli-deploy`  
+`heroku deploy:jar moosic.jar --app <appname>`  
 `git commit -am "Moosic Bot"`  
 `git push heroku master`  
 

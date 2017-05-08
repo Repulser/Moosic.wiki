@@ -20,18 +20,19 @@ heroku login
 8) Then navigate to where your moosic bot is - for ease of access we will assume your moosic bot is in a moosic folder on desktop.
 In the above case, type :
 `cd Desktop`
-<br>
+
 `cd moosic`
 
 9) Once you have navigated to your folder, type the following commands :
 `git add .`
-<br>
+
 `git commit -am "Moosic Bot"`
-<br>
+
 `git push heroku master`
 
 10) Once you have done that, type the following command :
 `heroku run chmod +x run_linux.sh`
+
 `heroku run:detached ./run_linux.sh`
 
 <big>**Thats it! You have successfully hosted your very own Moosic bot for free! You will have to remake an application and redo the process after 22 days! Have fun!

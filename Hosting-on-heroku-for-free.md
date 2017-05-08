@@ -6,9 +6,9 @@
 
 2) Go to https://dashboard.heroku.com/ and click the create a new app button
 
-3) Assign the app a name, and choose the location to host it (we reccommend USA)
+3) Assign the app a name, and choose the location to host it (*we recommend USA*)
 
-4) After creating the app, click the app and go to "Deploy" Tab
+4) After creating the app, click the app and go to **"Deploy"** Tab
 
 5) In this guide, we will be using Heroku CLI so make sure you install it.
 
@@ -29,10 +29,9 @@ In the above case, type:
 `git commit -am "Moosic Bot"`  
 `git push heroku master`  
 
-10) Once you have done that, type the following command :
-`heroku run chmod +x run_linux.sh`
-
-`heroku run:detached ./run_linux.sh`
+10) Once you have done that, type the following command :  
+`heroku run chmod +x run_linux.sh`  
+`heroku run:detached ./run_linux.sh`  
 
 <big>**Thats it! You have successfully hosted your very own Moosic bot for free! You will have to remake an application and redo the process after 22 days! Have fun!
 If you have any doubts, feel free to join our support server!**<big>

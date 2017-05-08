@@ -32,4 +32,4 @@ In the above case, type:
 `heroku run:detached ./run_linux.sh`  
 
 <big>**Thats it! You have successfully hosted your very own Moosic bot for free! You will have to remake an application and redo the process after 22 days! Have fun!
-If you have any doubts, feel free to join our support server!**<big>
+If you have any doubts, feel free to join our support server [Here](https://discord.io/botz)**<big>

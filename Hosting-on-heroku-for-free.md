@@ -1,6 +1,6 @@
 ## This guide will walk you through the steps to hosting your own moosic for free
 
-<big>**Make sure you have already set up your moosic bot, if you're not sure how, [click here](https://github.com/repulser/moosic)**<big>
+<big>**Make sure you have already set up your moosic bot, if you're not sure how, [click here](https://github.com/Repulser/Moosic/wiki/Setting-up-the-bot-for-the-first-time)**<big>
 
 1) First go to https://heroku.com/ and register and make sure you verify your email!
 

@@ -26,7 +26,7 @@ In the above case, type:
 
 9) Once you have navigated to your folder, type the following commands :
 
-`git add .`
+`git add .
 git commit -am "Moosic Bot"
 git push heroku master`
 

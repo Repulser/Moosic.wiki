@@ -1,4 +1,4 @@
-# This guide will walk you through the steps to hosting your own moosic for free
+## This guide will walk you through the steps to hosting your own moosic for free
 
 <big>**Make sure you have already set up your moosic bot, if you're not sure how, [click here](https://github.com/repulser/moosic)**<big>
 

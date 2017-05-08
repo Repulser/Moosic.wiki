@@ -12,8 +12,8 @@
 
 5) In this guide, we will be using Heroku CLI so make sure you install it.
 
-6) After installing it, open Git and type the following commands :
-heroku login
+6) After installing it, open Git and type the following commands:  
+`heroku login`
 
 7)  Then login with your heroku account credentials.
 

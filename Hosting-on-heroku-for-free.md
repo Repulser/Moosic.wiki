@@ -18,16 +18,16 @@ heroku login
 7)  Then login with your heroku account credentials.
 
 8) Then navigate to where your moosic bot is - for ease of access we will assume your moosic bot is in a moosic folder on desktop.
-In the above case, type :
-`cd Desktop`
 
+In the above case, type:
+
+`cd Desktop`
 `cd moosic`
 
 9) Once you have navigated to your folder, type the following commands :
+
 `git add .`
-
 `git commit -am "Moosic Bot"`
-
 `git push heroku master`
 
 10) Once you have done that, type the following command :

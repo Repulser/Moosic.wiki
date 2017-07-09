@@ -2,7 +2,7 @@
 
 1. Get the latest version from [Here](https://github.com/Repulser/Moosic/releases/), Get the zip file **NOT** the source code.
 
-2. Place a list of individual song urls inside `songs.txt`, Supported formats include youtube and soundcloud.
+2. Extract all the files into a folder and place a list of individual song urls inside `songs.txt`, Supported formats include youtube and soundcloud.
 
 3. Create a bot token, a good guide is [Here](https://twentysix26.github.io/Red-Docs/red_guide_bot_accounts/#creating-a-new-bot-account)
 

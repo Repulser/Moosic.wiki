@@ -11,5 +11,5 @@
 5. Inside `bot.cfg` edit the Channel ID field to a voice channel ID, the channels ID can be grabbed using discord developer mode (Settings -> Appearance) Then you can just Right click any voice channel and Copy ID.
 
 6. To add the bot use the Url the bot prints in console, Alternatively you can get the client ID from the page where you created the bot token and place it in this URL:  
-https://discordapp.com/oauth2/authorize?client_id=client_id&scope=bot
+https://discordapp.com/oauth2/authorize?client_id=your_bots_client_id_here&scope=bot
 

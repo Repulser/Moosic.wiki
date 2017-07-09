@@ -12,7 +12,7 @@
 
 5) In this guide, we will be using Heroku CLI so make sure you install it.
 
-6) After installing it, open CMD inside the folder you have Moosic setup in, and type the following command:  
+6) After installing it, open CMD *inside the folder you have Moosic setup in by Shift + Right Clicking a blank space in the folder then clicking open command window here*, and type the following command:  
 `heroku login`
 
 7)  Then login with your heroku account credentials.

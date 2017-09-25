@@ -1,6 +1,6 @@
 1. If you are not using the heroku guide, install java. (Use google)
 
-1. Get the latest version from [Here](https://github.com/Repulser/Moosic/releases/), Get the zip file **NOT** the source code.
+1. Get the latest version from [Here](https://github.com/Repulser/Moosic/releases/), Get the relevant files **NOT** the source code.
 
 2. Extract all the files into a folder and place a list of individual song urls inside `songs.txt`, Supported formats include youtube and soundcloud.
 

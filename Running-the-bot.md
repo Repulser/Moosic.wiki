@@ -1,6 +1,3 @@
-# This guide is only applicable if you are hosting yourself
-
-
 ## Windows
 **Double click the bat file titled `run_windows.bat`**
 ## Linux
